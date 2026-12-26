@@ -1,0 +1,46 @@
+=== SiNilai v1.1 ===
+sinilai.txt belum ada; mulai dari daftar kosong.
+Tambah mahasiswa (0 sampai 50): 
+--- Mahasiswa ke-1 dari 6 ---
+Nama      : NPM       : Kehadiran : Mingguan  : UTS       : UAS       :   Siti Aminah           83.97  A  Lulus
+
+--- Mahasiswa ke-2 dari 6 ---
+Nama      : Nama tidak boleh kosong.
+Nama      : NPM       : Kehadiran : Mingguan  : UTS       : UAS       :   Budi Santoso          67.75  C+ Lulus
+
+--- Mahasiswa ke-3 dari 6 ---
+Nama      : Nama tidak boleh mengandung angka.
+Nama      : NPM       : Kehadiran : Mingguan  : UTS       : UAS       :   Rina Wati             49.50  D  Belum lulus
+
+--- Mahasiswa ke-4 dari 6 ---
+Nama      : NPM       : Kehadiran : Mingguan  : Harus angka 0 sampai 100. Mingguan  : UTS       : UAS       :   Dewi Lestari          90.00  A  Lulus
+
+--- Mahasiswa ke-5 dari 6 ---
+Nama      : NPM       : Kehadiran : Mingguan  : UTS       : Harus angka 0 sampai 100. UTS       : UAS       :   Eko Prasetyo          71.00  B  Lulus
+
+--- Mahasiswa ke-6 dari 6 ---
+Nama      : NPM       : Kehadiran : Mingguan  : UTS       : UAS       :   Fajar Nugroho         25.75  E  Belum lulus
+
+=== Peringkat Kelas ===
+ 1. 2024010104  Dewi Lestari          90.00  A
+ 2. 2024010101  Siti Aminah           83.97  A
+ 3. 2024010105  Eko Prasetyo          71.00  B
+ 4. 2024010102  Budi Santoso          67.75  C+
+ 5. 2024010103  Rina Wati             49.50  D
+ 6. 2024010106  Fajar Nugroho         25.75  E
+
+=== Laporan Kelas ===
+Jumlah mahasiswa : 6
+Lulus            : 4
+Belum lulus      : 2
+Rata-rata kelas  : 64.66
+Tertinggi        : Dewi Lestari (90.00)
+
+Sebaran huruf mutu:
+A | ## 2
+B | # 1
+C | # 1
+D | # 1
+E | # 1
+
+Tersimpan 6 mahasiswa ke sinilai.txt.
